@@ -1,8 +1,8 @@
 {
-  "id": "community.constance.debugmenu",",
-  "name": "ConstanceDebugMod",
+  "id": "community.constance.debugmenu",
+  "name": "Constance Debug Menu",
   "author": "roliqz",
-  "version": "1.0.0",
+  "version": "0.1.1",
   "description": "Simple debug mod",
   "gameVersion": ">=1.1.0",
   "dependencies": {},
