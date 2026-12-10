@@ -1,0 +1,11 @@
+{
+  "id": "community.constance.debugmenu",",
+  "name": "ConstanceDebugMod",
+  "author": "roliqz",
+  "version": "1.0.0",
+  "description": "Simple debug mod",
+  "gameVersion": ">=1.1.0",
+  "dependencies": {},
+  "conflicts": [],
+  "repo": "https://github.com/TheBigChicken85/ConstanceDebugMod"
+}
