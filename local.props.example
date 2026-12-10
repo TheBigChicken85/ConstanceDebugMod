@@ -1,0 +1,20 @@
+<!--
+  Copy this file to "local.props" (same folder as the .csproj) and edit the paths.
+  Only set what differs from the defaults. local.props is never overwritten by a new version of this project.
+-->
+<Project>
+  <PropertyGroup>
+    <!-- the folder with the game .exe -->
+    <GameDir>C:\Program Files (x86)\Steam\steamapps\common\Constance</GameDir>
+
+    <!-- uncomment if your Unity DLLs are somewhere else -->
+    <!-- <ManagedDir>C:\Program Files (x86)\Steam\steamapps\common\Constance\Constance_Data\Managed</ManagedDir> -->
+
+    <!-- uncomment if BepInEx is NOT inside the game folder (e.g. installed by a mod manager):
+         the folder containing BepInEx.dll and 0Harmony.dll -->
+    <!-- <BepInExCore>C:\Users\Timon\AppData\Roaming\Thunderstore Mod Manager\DataFolder\Constance\profiles\Default\BepInEx\core</BepInExCore> -->
+
+    <!-- where the built DLL should be copied (the "plugins" folder of the BepInEx that actually runs the game) -->
+    <!-- <PluginsDir>C:\Program Files (x86)\Steam\steamapps\common\Constance\BepInEx\plugins</PluginsDir> -->
+  </PropertyGroup>
+</Project>
